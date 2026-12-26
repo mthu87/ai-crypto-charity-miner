@@ -3,7 +3,7 @@ name: Refresh Bitcoin Pool Data
 on:
   workflow_dispatch:
   schedule:
- - cron: '0 6 * * *'
+    - cron: '0 6 * * *'
 
 permissions:
   contents: write
@@ -12,13 +12,13 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
- - uses: actions/checkout@v4
- - uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
- - name: Run refresh script
+      - name: Run refresh script
         run: python scripts/refresh_bitcoin_pool_data.py
- - name: Commit and push if changed
+      - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
