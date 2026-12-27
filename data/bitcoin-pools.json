@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "asset": "BTC",
-  "generated_at_utc": "2026-12-26T09:12:12.627960+00:00",
+  "generated_at_utc": "2026-12-27T12:58:54.506075+00:00",
   "source": {
     "name": "Mempool.space",
     "pools_url": "https://mempool.space/api/v1/mining/hashrate/pools/1m",
@@ -10,8 +10,8 @@
   "status": "live",
   "error": null,
   "network": {
-    "current_hashrate_hs": 850157621899206100000,
-    "current_difficulty": 134676186573113.9
+    "current_hashrate_hs": 867180000120592900000,
+    "current_difficulty": 126670117964737.3
   },
   "pools": [
     {
