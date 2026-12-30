@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "asset": "BTC",
-  "generated_at_utc": "2026-12-29T14:51:58.868234+00:00",
+  "generated_at_utc": "2026-12-30T13:59:42.284164+00:00",
   "source": {
     "name": "Mempool.space",
     "pools_url": "https://mempool.space/api/v1/mining/hashrate/pools/1m",
@@ -10,81 +10,81 @@
   "status": "live",
   "error": null,
   "network": {
-    "current_hashrate_hs": 933915864417156500000,
+    "current_hashrate_hs": 927729843275101500000,
     "current_difficulty": 126670117964737.3
   },
   "pools": [
     {
-      "name": "Foundry USA",
-      "avg_hashrate_hs": 259292834997559330000,
-      "share_fraction": 0.262213,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
+      "name": "AntPool",
+      "avg_hashrate_hs": 215189763735340250000,
+      "share_fraction": 0.218391,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     },
     {
-      "name": "AntPool",
-      "avg_hashrate_hs": 235631131423637540000,
-      "share_fraction": 0.238285,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
+      "name": "Foundry USA",
+      "avg_hashrate_hs": 206952834979920540000,
+      "share_fraction": 0.210031,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     },
     {
       "name": "F2Pool",
-      "avg_hashrate_hs": 151829264599331300000,
-      "share_fraction": 0.153539,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "name": "SpiderPool",
-      "avg_hashrate_hs": 78872345246405870000,
-      "share_fraction": 0.0797607,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
+      "avg_hashrate_hs": 174005119958241640000,
+      "share_fraction": 0.176594,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     },
     {
       "name": "ViaBTC",
-      "avg_hashrate_hs": 77886440930825800000,
-      "share_fraction": 0.0787637,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
+      "avg_hashrate_hs": 91635832404044400000,
+      "share_fraction": 0.092999,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     },
     {
-      "name": "Luxor",
-      "avg_hashrate_hs": 52252928725743890000,
-      "share_fraction": 0.0528415,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
+      "name": "SpiderPool",
+      "avg_hashrate_hs": 76191590987632430000,
+      "share_fraction": 0.077325,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     },
     {
       "name": "MARA Pool",
-      "avg_hashrate_hs": 44365694201103300000,
-      "share_fraction": 0.0448654,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
+      "avg_hashrate_hs": 70013894421067645000,
+      "share_fraction": 0.0710554,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     },
     {
-      "name": "OCEAN",
-      "avg_hashrate_hs": 35492555360882643000,
-      "share_fraction": 0.0358923,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
+      "name": "Luxor",
+      "avg_hashrate_hs": 50451188626945800000,
+      "share_fraction": 0.0512017,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     },
     {
       "name": "SECPOOL",
-      "avg_hashrate_hs": 27605320836242055000,
-      "share_fraction": 0.0279163,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
+      "avg_hashrate_hs": 41184643777098610000,
+      "share_fraction": 0.0417973,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "name": "OCEAN",
+      "avg_hashrate_hs": 36036563304961282000,
+      "share_fraction": 0.0365726,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     },
     {
       "name": "Braiins Pool",
-      "avg_hashrate_hs": 7887234524640586000,
-      "share_fraction": 0.00797607,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
+      "avg_hashrate_hs": 10296160944274653000,
+      "share_fraction": 0.0104493,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     },
     {
-      "name": "Poolin",
-      "avg_hashrate_hs": 5915425893480441000,
-      "share_fraction": 0.00598205,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
+      "name": "Unknown",
+      "avg_hashrate_hs": 3088848283282395600,
+      "share_fraction": 0.0031348,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     },
     {
       "name": "CloverPool",
-      "avg_hashrate_hs": 4929521577900367000,
-      "share_fraction": 0.00498504,
-      "sample_timestamp_utc": "2026-11-30T00:00:00+00:00"
+      "avg_hashrate_hs": 3088848283282395600,
+      "share_fraction": 0.0031348,
+      "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     }
   ]
 }
