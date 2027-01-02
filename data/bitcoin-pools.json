@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "asset": "BTC",
-  "generated_at_utc": "2027-01-01T14:49:29.388786+00:00",
+  "generated_at_utc": "2027-01-02T13:26:32.913284+00:00",
   "source": {
     "name": "Mempool.space",
     "pools_url": "https://mempool.space/api/v1/mining/hashrate/pools/1m",
@@ -10,7 +10,7 @@
   "status": "live",
   "error": null,
   "network": {
-    "current_hashrate_hs": 975908495112709200000,
+    "current_hashrate_hs": 973589788185719000000,
     "current_difficulty": 126670117964737.3
   },
   "pools": [
@@ -81,7 +81,7 @@
       "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
     },
     {
-      "name": "CloverPool",
+      "name": "Poolin",
       "avg_hashrate_hs": 3088848283282395600,
       "share_fraction": 0.0031348,
       "sample_timestamp_utc": "2026-12-07T00:00:00+00:00"
